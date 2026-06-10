@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio Mahasiswa</title>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: "Poppins", sans-serif;
+                scroll-behavior: smooth;
+            }
+
+            body {
+                background: #fff5f7;
+                color: #4a4a4a;
+            }
+
+            /* NAVBAR */
+
+            nav {
+                position: fixed;
+                width: 100%;
+                top: 0;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 10%;
+                background: rgba(15, 23, 42, 0.9);
+                backdrop-filter: blur(10px);
+                z-index: 1000;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+                font-weight: 700;
+                color: #ec4899;
+            }
+
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 30px;
+            }
+
+            nav ul li a {
+                text-decoration: none;
+                color: white;
+                transition: 0.3s;
+            }
+
+            nav ul li a:hover {
+                color: #ec4899;
+            }
+
+            /* HOME */
+
+            header {
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 20px;
+                background: linear-gradient(135deg, #fff5f7, #ffe4ec, #ffd6e7);
+            }
+
+            .hero {
+                max-width: 800px;
+            }
+
+            .profile {
+                width: 180px;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 5px solid #ec4899;
+                box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+                margin-bottom: 20px;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+                margin-bottom: 10px;
+            }
+
+            .hero p {
+                color: #4b5563;
+                font-weight: 500;
+            }
+
+            .btn {
+                display: inline-block;
+                margin-top: 25px;
+                padding: 12px 25px;
+                border-radius: 30px;
+                text-decoration: none;
+                color: white;
+                background: #ec4899;
+                transition: 0.3s;
+            }
+
+            .btn:hover {
+                background: #db2777;
+                transform: translateY(-3px);
+            }
+
+            /* SECTION */
+
+            section {
+                padding: 100px 10%;
+            }
+
+            .section-title {
+                text-align: center;
+                font-size: 2.2rem;
+                margin-bottom: 50px;
+                color: #f472b6;
+            }
+
+            /* ABOUT */
+
+            .about-content {
+                max-width: 900px;
+                margin: auto;
+                text-align: center;
+                line-height: 2;
+                color: #374151;
+            }
+
+            /* CARD */
+
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 25px;
+            }
+
+            .card {
+                background: #1e293b;
+                padding: 25px;
+                border-radius: 20px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+                transition: 0.3s;
+            }
+
+            .card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            }
+
+            .card h3 {
+                margin-bottom: 10px;
+            }
+
+            .card p {
+                color: #4b5563;
+                margin-bottom: 20px;
+            }
+
+            .card a {
+                text-decoration: none;
+                color: white;
+                background: #ec4899;
+                padding: 10px 18px;
+                border-radius: 10px;
+                display: inline-block;
+            }
+
+            .card a:hover {
+                background: #0ea5e9;
+            }
+
+            /* CONTACT */
+
+            .contact-box {
+                text-align: center;
+                line-height: 2.5;
+                color: #374151;
+                font-size: 1.1rem;
+            }
+
+            /* FOOTER */
+
+            footer {
+                background: #020617;
+                text-align: center;
+                padding: 25px;
+                color: #94a3b8;
+            }
+
+            @media (max-width: 768px) {
+                nav {
+                    flex-direction: column;
+                    gap: 15px;
+                }
+
+                nav ul {
+                    gap: 15px;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+
+                .hero h1 {
+                    font-size: 2rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- NAVBAR -->
+
+        <nav>
+            <div class="logo">Portofolio Maulia Fitri</div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- HOME -->
+
+        <header id="home">
+            <div class="hero">
+                <!-- GANTI DENGAN FOTO KAMU -->
+                <img src="foto.saya.jpeg" alt="Foto Profil" class="profile" />
+
+                <h1>Maulia Fitri</h1>
+
+                <p>
+                    Mahasiswa Universitas Lampung<br />
+
+                    Prodi Pendidikan Teknologi Informasi
+                </p>
+
+                <a href="#portfolio" class="btn"> Lihat Portfolio </a>
+            </div>
+        </header>
+
+        <!-- ABOUT -->
+
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+                <p>
+                    Selamat datang di website portofolio saya. Website ini digunakan sebagai media untuk menampilkan
+                    dokumentasi tugas dan kuis yang telah saya selesaikan selama mengikuti perkuliahan Grafika Komputer
+                    di Universitas Lampung.
+                </p>
+
+                <br />
+
+                <p>
+                    Melalui portfolio ini, saya dapat mendokumentasikan hasil pembelajaran serta perkembangan kemampuan
+                    saya dalam dunia teknologi dan pemrograman.
+                </p>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+
+        <section id="portfolio">
+            <h2 class="section-title">Tugas - Tugas</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Tugas 1</h3>
+                    <p>Deskripsi tugas pertama.</p>
+                    <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSeGdmqiBjwfB7gOt8V_UeeHM2PokdmsiRZS3Hg1OqvxTZfJIg/viewform?usp=header"
+                        >Lihat Tugas</a
+                    >
+                </div>
+
+                <div class="card">
+                    <h3>Tugas 2</h3>
+                    <p>Deskripsi tugas kedua.</p>
+                    <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSdIeOTxx-ej6jQqjWYISQ-XCRUp7gow1Bzh8Pkkpuqic6I23Q/viewform?usp=header"
+                        >Lihat Tugas</a
+                    >
+                </div>
+
+                <div class="card">
+                    <h3>Tugas 3</h3>
+                    <p>Deskripsi tugas ketiga.</p>
+                    <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSd50opSUndtLNICggy1dUhvmBtwnQpp-YEFO7KgkWKMVgrnsQ/viewform?usp=header"
+                        >Lihat Tugas</a
+                    >
+                </div>
+
+                <div class="card">
+                    <h3>Tugas 4</h3>
+                    <p>Deskripsi tugas keempat.</p>
+                    <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSdnQZ4t3CM78v5vRpvBNXYGM2yvB-sOoDlo1IoF21nmIRme6Q/viewform?usp=header"
+                        >Lihat Tugas</a
+                    >
+                </div>
+
+                <div class="card">
+                    <h3>Tugas 5</h3>
+                    <p>Deskripsi tugas kelima.</p>
+                    <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSetjGGCJ-TBRJajjJ-AXzflb9LF0bK0NvjBBPj01fRKhBl1UA/viewform?usp=header"
+                        >Lihat Tugas</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+
+        <section>
+            <h2 class="section-title">Quiz</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Quiz 1</h3>
+                    <p>Dokumentasi dan hasil Quiz 1.</p>
+                    <a href="https://youtu.be/go7WDWFRxb0?si=iwOVftxALlH9D5nu">Lihat Quiz</a>
+                </div>
+
+                <div class="card">
+                    <h3>Quiz 2</h3>
+                    <p>Dokumentasi dan hasil Quiz 2.</p>
+                    <a href="https://youtu.be/i8CsGjUOUuo">Lihat Quiz</a>
+                </div>
+
+                <div class="card">
+                    <h3>Quiz 3</h3>
+                    <p>Dokumentasi dan hasil Quiz 3.</p>
+                    <a href="https://youtu.be/AgqclZ1s0_4">Lihat Quiz</a>
+                </div>
+
+                <div class="card">
+                    <h3>Quiz 4</h3>
+                    <p>Dokumentasi dan hasil Quiz 4.</p>
+                    <a href="https://youtu.be/ZrCKSg_dgy0">Lihat Quiz</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact">
+            <h2 class="section-title">Contact</h2>
+
+            <div class="contact-box">
+                <p>📧 Email : 2513025002@students.unila.ac.id</p>
+
+                <p>📱 WhatsApp : +62 877-6005-5611</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>© 2026 Portfolio Maulia Fitri. All rights reserved.</footer>
+    </body>
+</html>
